@@ -1,0 +1,15 @@
+{
+  "note": "Loc 112 anh synth ban ngay khong mua suong va lap anh that 3 lan de giam domain gap.",
+  "real": 3,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

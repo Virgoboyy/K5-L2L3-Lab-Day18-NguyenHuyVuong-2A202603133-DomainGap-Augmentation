@@ -1,0 +1,22 @@
+{
+  "note": "Tu thu2, them augmentation don gian (lat ngang, doi mau HSV, scale, translate) de giam overfit.",
+  "real": 3,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "scale": 0.4,
+    "translate": 0.1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

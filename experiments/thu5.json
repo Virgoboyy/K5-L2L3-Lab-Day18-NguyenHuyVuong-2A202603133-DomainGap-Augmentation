@@ -1,0 +1,30 @@
+{
+  "note": "Tu thu4, them offline FDA doi mau synth theo anh that va dan them person/car de cai thien lop person.",
+  "real": 3,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "scale": 0.4,
+    "translate": 0.1,
+    "mosaic": 0.8,
+    "mixup": 0.15
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 2,
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

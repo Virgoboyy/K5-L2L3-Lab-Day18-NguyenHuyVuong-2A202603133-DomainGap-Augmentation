@@ -1,0 +1,96 @@
+{
+  "name": "thu5",
+  "seed": 0,
+  "config": {
+    "note": "Tu thu4, them offline FDA doi mau synth theo anh that va dan them person/car de cai thien lop person.",
+    "real": 3,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "scale": 0.4,
+      "translate": 0.1,
+      "mosaic": 0.8,
+      "mixup": 0.15
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 2,
+      "paste_person": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 112,
+    "augmented": 112
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "c06880d85378",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 8,
+        "fp": 9,
+        "ap50": 46.7,
+        "recall": 36.4,
+        "precision": 47.1
+      },
+      "car": {
+        "support": 103,
+        "tp": 60,
+        "fp": 18,
+        "ap50": 69.0,
+        "recall": 58.3,
+        "precision": 76.9
+      },
+      "all": {
+        "support": 125,
+        "tp": 68,
+        "fp": 27,
+        "ap50": 57.9,
+        "recall": 54.4,
+        "precision": 71.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "thu3",
+  "seed": 0,
+  "config": {
+    "note": "Tu thu2, them augmentation don gian (lat ngang, doi mau HSV, scale, translate) de giam overfit.",
+    "real": 3,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "scale": 0.4,
+      "translate": 0.1
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 112,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 81,
+  "labels": "c06880d85378",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 7,
+        "fp": 7,
+        "ap50": 41.9,
+        "recall": 31.8,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 103,
+        "tp": 68,
+        "fp": 19,
+        "ap50": 74.2,
+        "recall": 66.0,
+        "precision": 78.2
+      },
+      "all": {
+        "support": 125,
+        "tp": 75,
+        "fp": 26,
+        "ap50": 58.0,
+        "recall": 60.0,
+        "precision": 74.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

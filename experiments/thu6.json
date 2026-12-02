@@ -1,0 +1,24 @@
+{
+  "note": "Tu thu4, tang imgsz len 640, iterations len 800 va mo khoa backbone (freeze=0) de bat vat nho tot hon.",
+  "real": 3,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "scale": 0.4,
+    "translate": 0.1,
+    "mosaic": 0.8,
+    "mixup": 0.15
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}
